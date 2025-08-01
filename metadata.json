@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Vision Assistant",
+  "description": "",
+  "prompt": ""
+}
