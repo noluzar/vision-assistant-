@@ -275,7 +275,7 @@ const App: React.FC = () => {
     return (
       <div className="flex flex-col items-center justify-center text-center p-4">
         <img
-          src="https://storage.googleapis.com/fpl-assets/ai-assistant.png"
+          src="/3.avif"
           alt="A friendly AI robot assistant"
           className="w-48 h-48 rounded-full object-cover mb-6 border-4 border-gray-700 shadow-2xl"
           aria-hidden="true"
